@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>بطاقتي التعريفية</title>
+
+    <!-- ربط ملف CSS الخارجي -->
+    <link rel="stylesheet" href="style.css" type="text/css" />
+
+    <!-- Internal Style التنسيق الداخلي -->
+    <style>
+        p {
+            background-color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>أهلاً بكم في صفحتي الشخصية</h1>
+    <h2>information systems student</h2>
+
+    <p>أنا طالبه في قسم نظم معلومات الأعمال، أهتم بتصميم وتطوير مواقع الويب وتطبيقات الإنترنت باستخدام HTML و CSS.</p>
+
+    <!-- Inline Style التنسيق السطري -->
+    <p style="color: purple; font-weight: bold; font-style: italic;">للتواصل معي عبر البريد الإلكتروني: student@example.com</p>
+   
+  <button id="welcomeBtn" type="button">اضغطي للترحيب</button>
+    <p id="welcomeMsg"></p>
+
+    <script>
+      const welcomeBtn = document.getElementById("welcomeBtn");
+      const welcomeMsg = document.getElementById("welcomeMsg");
+
+      welcomeBtn.addEventListener("click", function () {
+        welcomeMsg.textContent ="اهلا بك في صفحتي الشخصيه!;"
+      });
+    </script> 
+   
+   
+    
+</body> 
+</html>
+
